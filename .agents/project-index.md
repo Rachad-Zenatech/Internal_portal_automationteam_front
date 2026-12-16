@@ -8,7 +8,7 @@ For function and route definitions with their line numbers, grep `.agents/code-m
 - scripts/reload-android.js (82 lines) - reload android
 - scripts/start-android.js (195 lines) - Check ANDROID_HOME or ANDROID_SDK_ROOT environment variables first
 - src/App.native.tsx (81 lines) - app.native
-- src/App.tsx (222 lines) - app
+- src/App.tsx (220 lines) - app
 - src/components/AppShell/AppShell.tsx (51 lines) - Set initial state
 - src/components/AppShell/Breadcrumbs.tsx (138 lines) - breadcrumbs (components  app shell)
 - src/components/AppShell/ConnectionStatusLight.tsx (263 lines) - connection status light (components  app shell)
@@ -87,8 +87,9 @@ For function and route definitions with their line numbers, grep `.agents/code-m
 - src/pages/Logs/SystemLogsPage.tsx (1065 lines) - system logs page (pages  logs)
 - src/pages/PendingAccess.native.tsx (129 lines) - pending access.native (pages)
 - src/pages/PendingAccess.tsx (62 lines) - If user somehow gets another role, maybe redirect them to home
+- src/services/actionMeta.ts (122 lines) - action meta (services)
 - src/services/api.ts (6 lines) - api (services)
-- src/services/apiClient.ts (333 lines) - api client (services)
+- src/services/apiClient.ts (258 lines) - api client (services)
 - src/services/errorReporting.ts (75 lines) - error reporting (services)
 - src/services/helper.ts (17 lines) - helper (services)
 - src/services/queryKeys.ts (25 lines) - Centralized React Query keys for consistent invalidation and caching.

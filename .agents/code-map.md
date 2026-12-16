@@ -23,6 +23,6 @@ to find the right file.
 | .agents/code-map/src__pages__Configurations__aiStatus.md | 6 | 2 KB |
 | .agents/code-map/src__pages__Log.md | 1 | 1 KB |
 | .agents/code-map/src__pages__Logs.md | 1 | 1 KB |
-| .agents/code-map/src__services.md | 5 | 1 KB |
+| .agents/code-map/src__services.md | 6 | 2 KB |
 | .agents/code-map/src__types.md | 5 | 2 KB |
 | .agents/code-map/src__utils.md | 2 | 1 KB |

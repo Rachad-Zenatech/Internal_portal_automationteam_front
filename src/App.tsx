@@ -71,7 +71,6 @@ function App() {
               {/* Configuration Routes */}
               <Route path="/configuration" element={<Navigate to="/configurations/users" replace />} />
               <Route path="/configurations" element={<Navigate to="/configurations/users" replace />} />
-
               {/* Users */}
               <Route
                 path="/configuration/users"
@@ -89,7 +88,6 @@ function App() {
                   </ProtectedRoute>
                 }
               />
-
               {/* Roles */}
               <Route
                 path="/configuration/roles"
